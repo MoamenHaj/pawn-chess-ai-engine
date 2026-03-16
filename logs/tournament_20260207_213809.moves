@@ -1,0 +1,9 @@
+# AISimplifiedChess move log (replayable)
+# Format: <ply> <W|B> <move4>
+
+# GAME 1 WHITE=CLIENT1 BLACK=CLIENT2
+1 W e2e3
+RESULT WHITE reason=disconnect plies=1
+
+
+# ELO CLIENT1 1520.0 CLIENT2 1480.0

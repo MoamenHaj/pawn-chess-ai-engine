@@ -1,0 +1,83 @@
+[NET] Listening. Waiting for TWO clients...
+Client #1 connected
+Client #2 connected
+[HS] Handshaking CLIENT1...
+[HANDSHAKE] CLIENT1 OK
+[HANDSHAKE] CLIENT1 -> Setup Wa2 Wb2 Wc2 Wd2 We2 Wf2 Wg2 Wh2 Ba7 Bb7 Bc7 Bd7 Be7 Bf7 Bg7 Bh7
+[HANDSHAKE] CLIENT1 OK after Setup
+[HANDSHAKE] CLIENT1 -> Time 30
+[HANDSHAKE] CLIENT1 OK after Time
+[HS] Handshaking CLIENT2...
+[HANDSHAKE] CLIENT2 OK
+[HANDSHAKE] CLIENT2 -> Setup Wa2 Wb2 Wc2 Wd2 We2 Wf2 Wg2 Wh2 Ba7 Bb7 Bc7 Bd7 Be7 Bf7 Bg7 Bh7
+[HANDSHAKE] CLIENT2 OK after Setup
+[HANDSHAKE] CLIENT2 -> Time 30
+[HANDSHAKE] CLIENT2 OK after Time
+[READY] Both clients handshaken.
+[TOUR] Received pregame command: TOURNAMENT 100
+[TOUR] tournament accepted 100
+[TOUR] round start 1/100 WHITE=CLIENT1 BLACK=CLIENT2
+------------------------------------------------------------
+[GAME 1] white=CLIENT1 black=CLIENT2
+[GAME] Begin sent to WHITE
+[MOVE] ply=1 WHITE -> e2e3
+[MOVE] ply=2 BLACK -> d7d5
+[MOVE] ply=3 WHITE -> a2a4
+[MOVE] ply=4 BLACK -> a7a5
+[MOVE] ply=5 WHITE -> b2b3
+[MOVE] ply=6 BLACK -> g7g5
+[MOVE] ply=7 WHITE -> c2c4
+[MOVE] ply=8 BLACK -> c7c6
+[MOVE] ply=9 WHITE -> d2d4
+[MOVE] ply=10 BLACK -> g5g4
+[MOVE] ply=11 WHITE -> f2f3
+[MOVE] ply=12 BLACK -> g4f3
+[MOVE] ply=13 WHITE -> g2f3
+[MOVE] ply=14 BLACK -> f7f5
+[MOVE] ply=15 WHITE -> c4c5
+[MOVE] ply=16 BLACK -> h7h5
+[MOVE] ply=17 WHITE -> h2h4
+[MOVE] ply=18 BLACK -> f5f4
+[MOVE] ply=19 WHITE -> e3f4
+[MOVE] ply=20 BLACK -> e7e5
+[MOVE] ply=21 WHITE -> d4e5
+[MOVE] ply=22 BLACK -> d5d4
+[MOVE] ply=23 WHITE -> e5e6
+[MOVE] ply=24 BLACK -> d4d3
+[MOVE] ply=25 WHITE -> e6e7
+[MOVE] ply=26 BLACK -> d3d2
+[MOVE] ply=27 WHITE -> e7e8
+[MOVE] ply=28 BLACK -> d2d1
+[END] RESIGNATION by WHITE at ply 29 | winner=BLACK
+[TOUR] round end 1/100 winner=BLACK reason=resignation plies=28 CLIENT1_wins=0 CLIENT2_wins=1
+[TOUR] round start 2/100 WHITE=CLIENT2 BLACK=CLIENT1
+------------------------------------------------------------
+[GAME 2] white=CLIENT2 black=CLIENT1
+[GAME] Begin sent to WHITE
+[MOVE] ply=1 WHITE -> a2a4
+[MOVE] ply=2 BLACK -> g7g5
+[MOVE] ply=3 WHITE -> d2d4
+[MOVE] ply=4 BLACK -> g5g4
+[MOVE] ply=5 WHITE -> e2e4
+[MOVE] ply=6 BLACK -> a7a5
+[MOVE] ply=7 WHITE -> d4d5
+[MOVE] ply=8 BLACK -> b7b6
+[MOVE] ply=9 WHITE -> e4e5
+[MOVE] ply=10 BLACK -> c7c5
+[MOVE] ply=11 WHITE -> d5c6
+[MOVE] ply=12 BLACK -> d7c6
+[MOVE] ply=13 WHITE -> f2f3
+[MOVE] ply=14 BLACK -> g4f3
+[MOVE] ply=15 WHITE -> g2f3
+[MOVE] ply=16 BLACK -> c5c4
+[END] RESIGNATION by WHITE at ply 17 | winner=BLACK
+[TOUR] round end 2/100 winner=BLACK reason=resignation plies=16 CLIENT1_wins=1 CLIENT2_wins=1
+[SYNC] Failed to send Reset to both clients
+[STOP] Ending due to resync failure
+By-color results: WHITE 0 | BLACK 2 | D 0
+---------------- Player Results ----------------
+  CLIENT1: 1/100 (0.010)
+  CLIENT2: 1/100 (0.010)
+ELO not updated (incomplete tournament: 2/100 games)
+[STOP] Closing sockets.
+[LOG] logs\tournament_20260210_225913.log

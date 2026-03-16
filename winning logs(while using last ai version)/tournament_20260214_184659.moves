@@ -1,0 +1,72 @@
+# AISimplifiedChess move log (replayable)
+# Format: <ply> <W|B> <move4>
+
+# GAME 1 WHITE=CLIENT1 BLACK=CLIENT2
+1 W e2e3
+2 B d7d5
+3 W a2a4
+4 B a7a5
+5 W b2b3
+6 B g7g5
+7 W c2c4
+8 B c7c6
+9 W d2d4
+10 B g5g4
+11 W f2f3
+12 B g4f3
+13 W g2f3
+14 B f7f5
+15 W c4c5
+16 B h7h5
+17 W h2h4
+18 B f5f4
+19 W e3f4
+20 B e7e5
+21 W d4e5
+22 B d5d4
+23 W e5e6
+24 B d4d3
+25 W e6e7
+26 B d3d2
+27 W e7e8
+28 B d2d1
+RESULT BLACK reason=resignation plies=28
+
+# GAME 2 WHITE=CLIENT2 BLACK=CLIENT1
+1 W a2a4
+2 B g7g5
+3 W d2d4
+4 B g5g4
+5 W a4a5
+6 B a7a6
+7 W d4d5
+8 B b7b5
+9 W c2c3
+10 B c7c5
+11 W f2f3
+12 B g4f3
+13 W e2f3
+14 B b5b4
+15 W g2g4
+16 B b4c3
+17 W b2c3
+18 B f7f6
+19 W h2h4
+20 B c5c4
+21 W f3f4
+22 B e7e5
+23 W g4g5
+24 B f6f5
+25 W h4h5
+26 B e5f4
+27 W g5g6
+28 B h7g6
+29 W h5h6
+30 B f4f3
+31 W h6h7
+32 B f3f2
+33 W h7h8
+RESULT WHITE reason=resignation plies=33
+
+
+# ELO CLIENT1 1480.0 CLIENT2 1520.0

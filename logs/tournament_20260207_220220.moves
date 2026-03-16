@@ -1,0 +1,37 @@
+# AISimplifiedChess move log (replayable)
+# Format: <ply> <W|B> <move4>
+
+# GAME 1 WHITE=CLIENT1 BLACK=CLIENT2
+1 W e2e3
+2 B b7b5
+3 W a2a3
+4 B f7f5
+5 W b2b4
+6 B e7e5
+7 W c2c3
+8 B e5e4
+9 W h2h3
+10 B g7g5
+11 W c3c4
+12 B b5c4
+13 W g2g3
+14 B h7h5
+15 W b4b5
+16 B h5h4
+17 W g3h4
+18 B g5h4
+19 W a3a4
+20 B c7c6
+21 W d2d4
+22 B c4c3
+23 W f2f4
+24 B c3c2
+25 W a4a5
+26 B c2c1
+RESULT BLACK reason=resignation plies=26
+
+# GAME 2 WHITE=CLIENT2 BLACK=CLIENT1
+1 W d4d5
+2 B g7g5
+RESULT BLACK reason=disconnect plies=2
+

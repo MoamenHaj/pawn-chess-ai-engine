@@ -1,0 +1,62 @@
+[NET] Listening. Waiting for TWO clients...
+Client #1 connected
+Client #2 connected
+[HS] Handshaking CLIENT1...
+[HANDSHAKE] CLIENT1 OK
+[HANDSHAKE] CLIENT1 -> Setup Wa2 Wb2 Wc2 Wd2 We2 Wf2 Wg2 Wh2 Ba7 Bb7 Bc7 Bd7 Be7 Bf7 Bg7 Bh7
+[HANDSHAKE] CLIENT1 OK after Setup
+[HANDSHAKE] CLIENT1 -> Time 30
+[HANDSHAKE] CLIENT1 OK after Time
+[HS] Handshaking CLIENT2...
+[HANDSHAKE] CLIENT2 OK
+[HANDSHAKE] CLIENT2 -> Setup Wa2 Wb2 Wc2 Wd2 We2 Wf2 Wg2 Wh2 Ba7 Bb7 Bc7 Bd7 Be7 Bf7 Bg7 Bh7
+[HANDSHAKE] CLIENT2 OK after Setup
+[HANDSHAKE] CLIENT2 -> Time 30
+[HANDSHAKE] CLIENT2 OK after Time
+[READY] Both clients handshaken.
+[TOUR] Received pregame command: TOURNAMENT 1
+[TOUR] tournament accepted 1
+[TOUR] round start 1/1 WHITE=CLIENT1 BLACK=CLIENT2
+------------------------------------------------------------
+[GAME 1] white=CLIENT1 black=CLIENT2
+[GAME] Begin sent to WHITE
+[MOVE] ply=1 WHITE -> e2e3
+[MOVE] ply=2 BLACK -> b7b5
+[MOVE] ply=3 WHITE -> a2a3
+[MOVE] ply=4 BLACK -> f7f5
+[MOVE] ply=5 WHITE -> b2b4
+[MOVE] ply=6 BLACK -> e7e5
+[MOVE] ply=7 WHITE -> c2c3
+[MOVE] ply=8 BLACK -> e5e4
+[MOVE] ply=9 WHITE -> h2h3
+[MOVE] ply=10 BLACK -> g7g5
+[MOVE] ply=11 WHITE -> c3c4
+[MOVE] ply=12 BLACK -> b5c4
+[MOVE] ply=13 WHITE -> g2g3
+[MOVE] ply=14 BLACK -> h7h5
+[MOVE] ply=15 WHITE -> b4b5
+[MOVE] ply=16 BLACK -> h5h4
+[MOVE] ply=17 WHITE -> g3h4
+[MOVE] ply=18 BLACK -> g5h4
+[MOVE] ply=19 WHITE -> a3a4
+[MOVE] ply=20 BLACK -> c7c6
+[MOVE] ply=21 WHITE -> d2d4
+[MOVE] ply=22 BLACK -> c4c3
+[MOVE] ply=23 WHITE -> f2f4
+[MOVE] ply=24 BLACK -> c3c2
+[MOVE] ply=25 WHITE -> a4a5
+[MOVE] ply=26 BLACK -> c2c1
+[END] RESIGNATION by WHITE at ply 27 | winner=BLACK
+[TOUR] round end 1/1 winner=BLACK reason=resignation plies=26 CLIENT1_wins=0 CLIENT2_wins=1
+[SYNC] CLIENT2 disconnected while waiting for Ready
+[STOP] Ending due to resync failure
+By-color results: WHITE 0 | BLACK 1 | D 0
+---------------- Player Results ----------------
+  CLIENT1: 0/1 (0.000)
+  CLIENT2: 1/1 (1.000)
+
+ELO (baseline=1500 K=40):
+  CLIENT1: 1500.0 -> 1480.0 (Δ -20.0)
+  CLIENT2: 1500.0 -> 1520.0 (Δ +20.0)
+[STOP] Closing sockets.
+[LOG] logs\tournament_20260207_214147.log

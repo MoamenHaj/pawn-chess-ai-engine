@@ -1,0 +1,310 @@
+[NET] Listening. Waiting for TWO clients...
+Client #1 connected
+Client #2 connected
+[HS] Handshaking CLIENT1...
+[HANDSHAKE] CLIENT1 OK
+[HANDSHAKE] CLIENT1 -> Setup Wa2 Wb2 Wc2 Wd2 We2 Wf2 Wg2 Wh2 Ba7 Bb7 Bc7 Bd7 Be7 Bf7 Bg7 Bh7
+[HANDSHAKE] CLIENT1 OK after Setup
+[HANDSHAKE] CLIENT1 -> Time 30
+[HANDSHAKE] CLIENT1 OK after Time
+[HS] Handshaking CLIENT2...
+[HANDSHAKE] CLIENT2 OK
+[HANDSHAKE] CLIENT2 -> Setup Wa2 Wb2 Wc2 Wd2 We2 Wf2 Wg2 Wh2 Ba7 Bb7 Bc7 Bd7 Be7 Bf7 Bg7 Bh7
+[HANDSHAKE] CLIENT2 OK after Setup
+[HANDSHAKE] CLIENT2 -> Time 30
+[HANDSHAKE] CLIENT2 OK after Time
+[READY] Both clients handshaken.
+[TOUR] Received pregame command: TOURNAMENT 100
+[TOUR] tournament accepted 100
+[TOUR] round start 1/100 WHITE=CLIENT1 BLACK=CLIENT2
+------------------------------------------------------------
+[GAME 1] white=CLIENT1 black=CLIENT2
+[GAME] Begin sent to WHITE
+[MOVE] ply=1 WHITE -> e2e3
+[MOVE] ply=2 BLACK -> d7d5
+[MOVE] ply=3 WHITE -> a2a4
+[MOVE] ply=4 BLACK -> a7a5
+[MOVE] ply=5 WHITE -> b2b3
+[MOVE] ply=6 BLACK -> g7g5
+[MOVE] ply=7 WHITE -> c2c4
+[MOVE] ply=8 BLACK -> c7c6
+[MOVE] ply=9 WHITE -> d2d4
+[MOVE] ply=10 BLACK -> g5g4
+[MOVE] ply=11 WHITE -> f2f3
+[MOVE] ply=12 BLACK -> g4f3
+[MOVE] ply=13 WHITE -> g2f3
+[MOVE] ply=14 BLACK -> f7f5
+[MOVE] ply=15 WHITE -> c4c5
+[MOVE] ply=16 BLACK -> h7h5
+[MOVE] ply=17 WHITE -> h2h4
+[MOVE] ply=18 BLACK -> f5f4
+[MOVE] ply=19 WHITE -> e3f4
+[MOVE] ply=20 BLACK -> e7e5
+[MOVE] ply=21 WHITE -> d4e5
+[MOVE] ply=22 BLACK -> d5d4
+[MOVE] ply=23 WHITE -> e5e6
+[MOVE] ply=24 BLACK -> d4d3
+[MOVE] ply=25 WHITE -> e6e7
+[MOVE] ply=26 BLACK -> d3d2
+[MOVE] ply=27 WHITE -> e7e8
+[MOVE] ply=28 BLACK -> d2d1
+[END] RESIGNATION by WHITE at ply 29 | winner=BLACK
+[TOUR] round end 1/100 winner=BLACK reason=resignation plies=28 CLIENT1_wins=0 CLIENT2_wins=1
+[TOUR] round start 2/100 WHITE=CLIENT2 BLACK=CLIENT1
+------------------------------------------------------------
+[GAME 2] white=CLIENT2 black=CLIENT1
+[GAME] Begin sent to WHITE
+[MOVE] ply=1 WHITE -> a2a4
+[MOVE] ply=2 BLACK -> g7g5
+[MOVE] ply=3 WHITE -> d2d4
+[MOVE] ply=4 BLACK -> g5g4
+[MOVE] ply=5 WHITE -> a4a5
+[MOVE] ply=6 BLACK -> a7a6
+[MOVE] ply=7 WHITE -> d4d5
+[MOVE] ply=8 BLACK -> b7b5
+[MOVE] ply=9 WHITE -> c2c3
+[MOVE] ply=10 BLACK -> c7c5
+[MOVE] ply=11 WHITE -> f2f3
+[MOVE] ply=12 BLACK -> g4f3
+[MOVE] ply=13 WHITE -> e2f3
+[MOVE] ply=14 BLACK -> b5b4
+[MOVE] ply=15 WHITE -> g2g4
+[MOVE] ply=16 BLACK -> b4c3
+[MOVE] ply=17 WHITE -> b2c3
+[MOVE] ply=18 BLACK -> f7f6
+[MOVE] ply=19 WHITE -> h2h4
+[MOVE] ply=20 BLACK -> c5c4
+[MOVE] ply=21 WHITE -> f3f4
+[MOVE] ply=22 BLACK -> e7e5
+[MOVE] ply=23 WHITE -> g4g5
+[MOVE] ply=24 BLACK -> f6f5
+[MOVE] ply=25 WHITE -> h4h5
+[MOVE] ply=26 BLACK -> e5f4
+[MOVE] ply=27 WHITE -> g5g6
+[MOVE] ply=28 BLACK -> h7g6
+[MOVE] ply=29 WHITE -> h5h6
+[MOVE] ply=30 BLACK -> f4f3
+[MOVE] ply=31 WHITE -> h6h7
+[MOVE] ply=32 BLACK -> f3f2
+[MOVE] ply=33 WHITE -> h7h8
+[END] RESIGNATION by BLACK at ply 34 | winner=WHITE
+[TOUR] round end 2/100 winner=WHITE reason=resignation plies=33 CLIENT1_wins=0 CLIENT2_wins=2
+[TOUR] round start 3/100 WHITE=CLIENT1 BLACK=CLIENT2
+------------------------------------------------------------
+[GAME 3] white=CLIENT1 black=CLIENT2
+[GAME] Begin sent to WHITE
+[MOVE] ply=1 WHITE -> h2h3
+[MOVE] ply=2 BLACK -> g7g5
+[MOVE] ply=3 WHITE -> a2a4
+[MOVE] ply=4 BLACK -> d7d5
+[MOVE] ply=5 WHITE -> b2b4
+[MOVE] ply=6 BLACK -> e7e5
+[MOVE] ply=7 WHITE -> c2c3
+[MOVE] ply=8 BLACK -> f7f5
+[MOVE] ply=9 WHITE -> d2d4
+[MOVE] ply=10 BLACK -> e5e4
+[MOVE] ply=11 WHITE -> g2g3
+[MOVE] ply=12 BLACK -> f5f4
+[MOVE] ply=13 WHITE -> e2e3
+[MOVE] ply=14 BLACK -> f4f3
+[MOVE] ply=15 WHITE -> h3h4
+[MOVE] ply=16 BLACK -> g5g4
+[MOVE] ply=17 WHITE -> h4h5
+[MOVE] ply=18 BLACK -> h7h6
+[MOVE] ply=19 WHITE -> c3c4
+[MOVE] ply=20 BLACK -> a7a5
+[MOVE] ply=21 WHITE -> b4a5
+[MOVE] ply=22 BLACK -> d5c4
+[MOVE] ply=23 WHITE -> d4d5
+[MOVE] ply=24 BLACK -> c4c3
+[MOVE] ply=25 WHITE -> a5a6
+[MOVE] ply=26 BLACK -> c3c2
+[MOVE] ply=27 WHITE -> d5d6
+[MOVE] ply=28 BLACK -> c2c1
+[END] RESIGNATION by WHITE at ply 29 | winner=BLACK
+[TOUR] round end 3/100 winner=BLACK reason=resignation plies=28 CLIENT1_wins=0 CLIENT2_wins=3
+[TOUR] round start 4/100 WHITE=CLIENT2 BLACK=CLIENT1
+------------------------------------------------------------
+[GAME 4] white=CLIENT2 black=CLIENT1
+[GAME] Begin sent to WHITE
+[MOVE] ply=1 WHITE -> a2a4
+[MOVE] ply=2 BLACK -> b7b5
+[MOVE] ply=3 WHITE -> a4b5
+[MOVE] ply=4 BLACK -> c7c5
+[MOVE] ply=5 WHITE -> f2f4
+[MOVE] ply=6 BLACK -> c5c4
+[MOVE] ply=7 WHITE -> f4f5
+[MOVE] ply=8 BLACK -> d7d5
+[MOVE] ply=9 WHITE -> h2h4
+[MOVE] ply=10 BLACK -> e7e5
+[MOVE] ply=11 WHITE -> g2g4
+[MOVE] ply=12 BLACK -> d5d4
+[MOVE] ply=13 WHITE -> c2c3
+[MOVE] ply=14 BLACK -> d4c3
+[MOVE] ply=15 WHITE -> b2c3
+[MOVE] ply=16 BLACK -> e5e4
+[MOVE] ply=17 WHITE -> g4g5
+[MOVE] ply=18 BLACK -> e4e3
+[MOVE] ply=19 WHITE -> d2e3
+[MOVE] ply=20 BLACK -> a7a5
+[MOVE] ply=21 WHITE -> b5b6
+[MOVE] ply=22 BLACK -> a5a4
+[MOVE] ply=23 WHITE -> f5f6
+[MOVE] ply=24 BLACK -> a4a3
+[MOVE] ply=25 WHITE -> f6g7
+[MOVE] ply=26 BLACK -> a3a2
+[MOVE] ply=27 WHITE -> g7g8
+[END] RESIGNATION by BLACK at ply 28 | winner=WHITE
+[TOUR] round end 4/100 winner=WHITE reason=resignation plies=27 CLIENT1_wins=0 CLIENT2_wins=4
+[TOUR] round start 5/100 WHITE=CLIENT1 BLACK=CLIENT2
+------------------------------------------------------------
+[GAME 5] white=CLIENT1 black=CLIENT2
+[GAME] Begin sent to WHITE
+[MOVE] ply=1 WHITE -> a2a4
+[MOVE] ply=2 BLACK -> c7c5
+[MOVE] ply=3 WHITE -> b2b3
+[MOVE] ply=4 BLACK -> f7f5
+[MOVE] ply=5 WHITE -> c2c4
+[MOVE] ply=6 BLACK -> b7b6
+[MOVE] ply=7 WHITE -> d2d3
+[MOVE] ply=8 BLACK -> f5f4
+[MOVE] ply=9 WHITE -> e2e3
+[MOVE] ply=10 BLACK -> e7e5
+[MOVE] ply=11 WHITE -> g2g4
+[MOVE] ply=12 BLACK -> g7g5
+[MOVE] ply=13 WHITE -> e3f4
+[MOVE] ply=14 BLACK -> e5f4
+[MOVE] ply=15 WHITE -> a4a5
+[MOVE] ply=16 BLACK -> b6a5
+[MOVE] ply=17 WHITE -> f2f3
+[MOVE] ply=18 BLACK -> a7a6
+[MOVE] ply=19 WHITE -> h2h3
+[MOVE] ply=20 BLACK -> a5a4
+[MOVE] ply=21 WHITE -> b3a4
+[MOVE] ply=22 BLACK -> d7d6
+[MOVE] ply=23 WHITE -> d3d4
+[MOVE] ply=24 BLACK -> a6a5
+[MOVE] ply=25 WHITE -> h3h4
+[MOVE] ply=26 BLACK -> g5h4
+[MOVE] ply=27 WHITE -> d4c5
+[MOVE] ply=28 BLACK -> h4h3
+[MOVE] ply=29 WHITE -> c5d6
+[MOVE] ply=30 BLACK -> h3h2
+[MOVE] ply=31 WHITE -> c4c5
+[MOVE] ply=32 BLACK -> h2h1
+[END] RESIGNATION by WHITE at ply 33 | winner=BLACK
+[TOUR] round end 5/100 winner=BLACK reason=resignation plies=32 CLIENT1_wins=0 CLIENT2_wins=5
+[TOUR] round start 6/100 WHITE=CLIENT2 BLACK=CLIENT1
+------------------------------------------------------------
+[GAME 6] white=CLIENT2 black=CLIENT1
+[GAME] Begin sent to WHITE
+[MOVE] ply=1 WHITE -> a2a4
+[MOVE] ply=2 BLACK -> e7e5
+[MOVE] ply=3 WHITE -> b2b4
+[MOVE] ply=4 BLACK -> e5e4
+[MOVE] ply=5 WHITE -> g2g4
+[MOVE] ply=6 BLACK -> a7a6
+[MOVE] ply=7 WHITE -> g4g5
+[MOVE] ply=8 BLACK -> b7b5
+[MOVE] ply=9 WHITE -> a4a5
+[MOVE] ply=10 BLACK -> c7c6
+[MOVE] ply=11 WHITE -> h2h4
+[MOVE] ply=12 BLACK -> d7d5
+[MOVE] ply=13 WHITE -> h4h5
+[MOVE] ply=14 BLACK -> d5d4
+[MOVE] ply=15 WHITE -> e2e3
+[MOVE] ply=16 BLACK -> d4e3
+[MOVE] ply=17 WHITE -> f2e3
+[MOVE] ply=18 BLACK -> h7h6
+[MOVE] ply=19 WHITE -> g5h6
+[MOVE] ply=20 BLACK -> g7h6
+[MOVE] ply=21 WHITE -> d2d3
+[MOVE] ply=22 BLACK -> e4d3
+[MOVE] ply=23 WHITE -> c2d3
+[MOVE] ply=24 BLACK -> f7f6
+[MOVE] ply=25 WHITE -> e3e4
+[MOVE] ply=26 BLACK -> c6c5
+[MOVE] ply=27 WHITE -> e4e5
+[MOVE] ply=28 BLACK -> f6e5
+[MOVE] ply=29 WHITE -> b4c5
+[MOVE] ply=30 BLACK -> b5b4
+[MOVE] ply=31 WHITE -> c5c6
+[MOVE] ply=32 BLACK -> b4b3
+[MOVE] ply=33 WHITE -> c6c7
+[MOVE] ply=34 BLACK -> b3b2
+[MOVE] ply=35 WHITE -> c7c8
+[END] RESIGNATION by BLACK at ply 36 | winner=WHITE
+[TOUR] round end 6/100 winner=WHITE reason=resignation plies=35 CLIENT1_wins=0 CLIENT2_wins=6
+[TOUR] round start 7/100 WHITE=CLIENT1 BLACK=CLIENT2
+------------------------------------------------------------
+[GAME 7] white=CLIENT1 black=CLIENT2
+[GAME] Begin sent to WHITE
+[MOVE] ply=1 WHITE -> f2f3
+[MOVE] ply=2 BLACK -> c7c5
+[MOVE] ply=3 WHITE -> a2a4
+[MOVE] ply=4 BLACK -> a7a5
+[MOVE] ply=5 WHITE -> b2b3
+[MOVE] ply=6 BLACK -> e7e5
+[MOVE] ply=7 WHITE -> c2c4
+[MOVE] ply=8 BLACK -> g7g6
+[MOVE] ply=9 WHITE -> d2d3
+[MOVE] ply=10 BLACK -> f7f5
+[MOVE] ply=11 WHITE -> g2g4
+[MOVE] ply=12 BLACK -> h7h5
+[MOVE] ply=13 WHITE -> h2h3
+[MOVE] ply=14 BLACK -> f5f4
+[MOVE] ply=15 WHITE -> d3d4
+[MOVE] ply=16 BLACK -> h5g4
+[MOVE] ply=17 WHITE -> f3g4
+[MOVE] ply=18 BLACK -> e5e4
+[MOVE] ply=19 WHITE -> b3b4
+[MOVE] ply=20 BLACK -> g6g5
+[MOVE] ply=21 WHITE -> h3h4
+[MOVE] ply=22 BLACK -> f4f3
+[MOVE] ply=23 WHITE -> e2f3
+[MOVE] ply=24 BLACK -> e4e3
+[MOVE] ply=25 WHITE -> f3f4
+[MOVE] ply=26 BLACK -> e3e2
+[MOVE] ply=27 WHITE -> b4c5
+[MOVE] ply=28 BLACK -> e2e1
+[END] RESIGNATION by WHITE at ply 29 | winner=BLACK
+[TOUR] round end 7/100 winner=BLACK reason=resignation plies=28 CLIENT1_wins=0 CLIENT2_wins=7
+[TOUR] round start 8/100 WHITE=CLIENT2 BLACK=CLIENT1
+------------------------------------------------------------
+[GAME 8] white=CLIENT2 black=CLIENT1
+[GAME] Begin sent to WHITE
+[MOVE] ply=1 WHITE -> a2a4
+[MOVE] ply=2 BLACK -> g7g6
+[MOVE] ply=3 WHITE -> d2d4
+[MOVE] ply=4 BLACK -> g6g5
+[MOVE] ply=5 WHITE -> a4a5
+[MOVE] ply=6 BLACK -> a7a6
+[MOVE] ply=7 WHITE -> d4d5
+[MOVE] ply=8 BLACK -> g5g4
+[MOVE] ply=9 WHITE -> f2f3
+[MOVE] ply=10 BLACK -> g4f3
+[MOVE] ply=11 WHITE -> g2f3
+[MOVE] ply=12 BLACK -> b7b5
+[MOVE] ply=13 WHITE -> h2h4
+[MOVE] ply=14 BLACK -> b5b4
+[MOVE] ply=15 WHITE -> h4h5
+[MOVE] ply=16 BLACK -> c7c5
+[MOVE] ply=17 WHITE -> c2c4
+[MOVE] ply=18 BLACK -> b4c3
+[MOVE] ply=19 WHITE -> h5h6
+[MOVE] ply=20 BLACK -> c3b2
+[MOVE] ply=21 WHITE -> d5d6
+[MOVE] ply=22 BLACK -> e7d6
+[MOVE] ply=23 WHITE -> e2e4
+[MOVE] ply=24 BLACK -> c5c4
+[END] RESIGNATION by WHITE at ply 25 | winner=BLACK
+[TOUR] round end 8/100 winner=BLACK reason=resignation plies=24 CLIENT1_wins=1 CLIENT2_wins=7
+[SYNC] Failed to send Reset to both clients
+[STOP] Ending due to resync failure
+By-color results: WHITE 3 | BLACK 5 | D 0
+---------------- Player Results ----------------
+  CLIENT1: 1/100 (0.010)
+  CLIENT2: 7/100 (0.070)
+ELO not updated (incomplete tournament: 8/100 games)
+[STOP] Closing sockets.
+[LOG] logs\tournament_20260211_003537.log

@@ -1,0 +1,17 @@
+# AISimplifiedChess move log (replayable)
+# Format: <ply> <W|B> <move4>
+
+# GAME 1 WHITE=CLIENT1 BLACK=CLIENT2
+1 W e2e3
+2 B Ready
+3 W a2a4
+4 B b7b5
+5 W a4b5
+6 B b5a4
+7 W c2c4
+8 B f7f5
+9 W d2d4
+RESULT WHITE reason=sendfail plies=9
+
+
+# ELO CLIENT1 1520.0 CLIENT2 1480.0

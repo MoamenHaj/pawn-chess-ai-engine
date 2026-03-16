@@ -1,0 +1,45 @@
+[NET] Listening. Waiting for TWO clients...
+Client #1 connected
+Client #2 connected
+[HS] Handshaking CLIENT1...
+[HANDSHAKE] CLIENT1 OK
+[HANDSHAKE] CLIENT1 -> Setup Wa2 Wb2 Wc2 Wd2 We2 Wf2 Wg2 Wh2 Ba7 Bb7 Bc7 Bd7 Be7 Bf7 Bg7 Bh7
+[HANDSHAKE] CLIENT1 OK after Setup
+[HANDSHAKE] CLIENT1 -> Time 30
+[HANDSHAKE] CLIENT1 OK after Time
+[HS] Handshaking CLIENT2...
+[HANDSHAKE] CLIENT2 OK
+[HANDSHAKE] CLIENT2 -> Setup Wa2 Wb2 Wc2 Wd2 We2 Wf2 Wg2 Wh2 Ba7 Bb7 Bc7 Bd7 Be7 Bf7 Bg7 Bh7
+[HANDSHAKE] CLIENT2 OK after Setup
+[HANDSHAKE] CLIENT2 -> Time 30
+[HANDSHAKE] CLIENT2 OK after Time
+[READY] Both clients handshaken.
+[TOUR] Received pregame command: TOURNAMENT 1
+[TOUR] tournament accepted 1
+[TOUR] round start 1/1 WHITE=CLIENT1 BLACK=CLIENT2
+------------------------------------------------------------
+[GAME 1] white=CLIENT1 black=CLIENT2
+[GAME] Begin sent to WHITE
+[MOVE] ply=1 WHITE -> e2e3
+[MOVE] ply=2 BLACK -> Ready
+[MOVE] ply=3 WHITE -> a2a4
+[MOVE] ply=4 BLACK -> b7b5
+[MOVE] ply=5 WHITE -> a4b5
+[MOVE] ply=6 BLACK -> b5a4
+[MOVE] ply=7 WHITE -> c2c4
+[MOVE] ply=8 BLACK -> f7f5
+[MOVE] ply=9 WHITE -> d2d4
+[END] sendfail to other after ply 9 | winner=WHITE
+[TOUR] round end 1/1 winner=WHITE reason=sendfail plies=9 CLIENT1_wins=1 CLIENT2_wins=0
+[SYNC] Failed to send Reset to both clients
+[STOP] Ending due to resync failure
+By-color results: WHITE 1 | BLACK 0 | D 0
+---------------- Player Results ----------------
+  CLIENT1: 1/1 (1.000)
+  CLIENT2: 0/1 (0.000)
+
+ELO (baseline=1500 K=40):
+  CLIENT1: 1500.0 -> 1520.0 (Δ +20.0)
+  CLIENT2: 1500.0 -> 1480.0 (Δ -20.0)
+[STOP] Closing sockets.
+[LOG] logs\tournament_20260207_213206.log

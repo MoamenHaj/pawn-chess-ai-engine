@@ -1,0 +1,121 @@
+[NET] Listening. Waiting for TWO clients...
+Client #1 connected
+Client #2 connected
+[HS] Handshaking CLIENT1...
+[HANDSHAKE] CLIENT1 OK
+[HANDSHAKE] CLIENT1 -> Setup Wa2 Wb2 Wc2 Wd2 We2 Wf2 Wg2 Wh2 Ba7 Bb7 Bc7 Bd7 Be7 Bf7 Bg7 Bh7
+[HANDSHAKE] CLIENT1 OK after Setup
+[HANDSHAKE] CLIENT1 -> Time 30
+[HANDSHAKE] CLIENT1 OK after Time
+[HS] Handshaking CLIENT2...
+[HANDSHAKE] CLIENT2 OK
+[HANDSHAKE] CLIENT2 -> Setup Wa2 Wb2 Wc2 Wd2 We2 Wf2 Wg2 Wh2 Ba7 Bb7 Bc7 Bd7 Be7 Bf7 Bg7 Bh7
+[HANDSHAKE] CLIENT2 OK after Setup
+[HANDSHAKE] CLIENT2 -> Time 30
+[HANDSHAKE] CLIENT2 OK after Time
+[READY] Both clients handshaken.
+[TOUR] Received pregame command: TOURNAMENT 100
+[TOUR] tournament accepted 100
+[TOUR] round start 1/100 WHITE=CLIENT1 BLACK=CLIENT2
+------------------------------------------------------------
+[GAME 1] white=CLIENT1 black=CLIENT2
+[GAME] Begin sent to WHITE
+[MOVE] ply=1 WHITE -> e2e3
+[MOVE] ply=2 BLACK -> b7b5
+[MOVE] ply=3 WHITE -> a2a3
+[MOVE] ply=4 BLACK -> f7f5
+[MOVE] ply=5 WHITE -> b2b4
+[MOVE] ply=6 BLACK -> e7e5
+[MOVE] ply=7 WHITE -> c2c3
+[MOVE] ply=8 BLACK -> e5e4
+[MOVE] ply=9 WHITE -> h2h3
+[MOVE] ply=10 BLACK -> h7h6
+[MOVE] ply=11 WHITE -> f2f4
+[MOVE] ply=12 BLACK -> h6h5
+[MOVE] ply=13 WHITE -> c3c4
+[MOVE] ply=14 BLACK -> b5c4
+[MOVE] ply=15 WHITE -> g2g3
+[MOVE] ply=16 BLACK -> c7c6
+[MOVE] ply=17 WHITE -> a3a4
+[MOVE] ply=18 BLACK -> a7a6
+[MOVE] ply=19 WHITE -> h3h4
+[MOVE] ply=20 BLACK -> d7d5
+[MOVE] ply=21 WHITE -> g3g4
+[MOVE] ply=22 BLACK -> c4c3
+[MOVE] ply=23 WHITE -> d2c3
+[MOVE] ply=24 BLACK -> d5d4
+[MOVE] ply=25 WHITE -> c3d4
+[MOVE] ply=26 BLACK -> h5g4
+[MOVE] ply=27 WHITE -> a4a5
+[MOVE] ply=28 BLACK -> g4g3
+[MOVE] ply=29 WHITE -> b4b5
+[MOVE] ply=30 BLACK -> g3g2
+[MOVE] ply=31 WHITE -> d4d5
+[MOVE] ply=32 BLACK -> g2g1
+[END] RESIGNATION by WHITE at ply 33 | winner=BLACK
+[TOUR] round end 1/100 winner=BLACK reason=resignation plies=32 CLIENT1_wins=0 CLIENT2_wins=1
+[TOUR] round start 2/100 WHITE=CLIENT2 BLACK=CLIENT1
+------------------------------------------------------------
+[GAME 2] white=CLIENT2 black=CLIENT1
+[GAME] Begin sent to WHITE
+[MOVE] ply=1 WHITE -> c2c4
+[MOVE] ply=2 BLACK -> g7g5
+[MOVE] ply=3 WHITE -> g2g4
+[MOVE] ply=4 BLACK -> a7a5
+[MOVE] ply=5 WHITE -> d2d4
+[MOVE] ply=6 BLACK -> a5a4
+[MOVE] ply=7 WHITE -> e2e4
+[MOVE] ply=8 BLACK -> b7b6
+[MOVE] ply=9 WHITE -> c4c5
+[MOVE] ply=10 BLACK -> b6c5
+[MOVE] ply=11 WHITE -> d4c5
+[MOVE] ply=12 BLACK -> d7d6
+[MOVE] ply=13 WHITE -> c5c6
+[MOVE] ply=14 BLACK -> e7e6
+[MOVE] ply=15 WHITE -> b2b4
+[MOVE] ply=16 BLACK -> a4b3
+[MOVE] ply=17 WHITE -> a2b3
+[MOVE] ply=18 BLACK -> d6d5
+[MOVE] ply=19 WHITE -> f2f4
+[MOVE] ply=20 BLACK -> d5e4
+[MOVE] ply=21 WHITE -> h2h3
+[MOVE] ply=22 BLACK -> e4e3
+[MOVE] ply=23 WHITE -> h3h4
+[MOVE] ply=24 BLACK -> e3e2
+[MOVE] ply=25 WHITE -> h4h5
+[MOVE] ply=26 BLACK -> e2e1
+[MOVE] ply=27 WHITE -> b3b4
+[END] RESIGNATION by BLACK at ply 28 | winner=WHITE
+[TOUR] round end 2/100 winner=WHITE reason=resignation plies=27 CLIENT1_wins=0 CLIENT2_wins=2
+[TOUR] round start 3/100 WHITE=CLIENT1 BLACK=CLIENT2
+------------------------------------------------------------
+[GAME 3] white=CLIENT1 black=CLIENT2
+[GAME] Begin sent to WHITE
+[MOVE] ply=1 WHITE -> h2h3
+[MOVE] ply=2 BLACK -> g7g5
+[MOVE] ply=3 WHITE -> a2a4
+[MOVE] ply=4 BLACK -> d7d5
+[MOVE] ply=5 WHITE -> b2b4
+[MOVE] ply=6 BLACK -> d5d4
+[MOVE] ply=7 WHITE -> c2c4
+[MOVE] ply=8 BLACK -> d4c3
+[MOVE] ply=9 WHITE -> d2c3
+[MOVE] ply=10 BLACK -> f7f5
+[MOVE] ply=11 WHITE -> e2e3
+[MOVE] ply=12 BLACK -> f5f4
+[MOVE] ply=13 WHITE -> g2g4
+[MOVE] ply=14 BLACK -> f4g3
+[MOVE] ply=15 WHITE -> f2g3
+[MOVE] ply=16 BLACK -> h7h5
+[MOVE] ply=17 WHITE -> g4h5
+[END] disconnect by BLACK at ply 18 | winner=WHITE
+[TOUR] round end 3/100 winner=WHITE reason=disconnect plies=17 CLIENT1_wins=1 CLIENT2_wins=2
+[SYNC] Failed to send Reset to both clients
+[STOP] Ending due to resync failure
+By-color results: WHITE 2 | BLACK 1 | D 0
+---------------- Player Results ----------------
+  CLIENT1: 1/100 (0.010)
+  CLIENT2: 2/100 (0.020)
+ELO not updated (incomplete tournament: 3/100 games)
+[STOP] Closing sockets.
+[LOG] logs\tournament_20260207_224738.log

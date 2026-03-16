@@ -1,0 +1,232 @@
+# AISimplifiedChess move log (replayable)
+# Format: <ply> <W|B> <move4>
+
+# GAME 1 WHITE=CLIENT1 BLACK=CLIENT2
+1 W e2e3
+2 B b7b5
+3 W a2a3
+4 B f7f5
+5 W b2b4
+6 B e7e5
+7 W c2c3
+8 B e5e4
+9 W h2h3
+10 B g7g5
+11 W c3c4
+12 B b5c4
+13 W g2g3
+14 B h7h5
+15 W b4b5
+16 B h5h4
+17 W g3h4
+18 B g5h4
+19 W a3a4
+20 B c7c6
+21 W d2d4
+22 B c4c3
+23 W f2f4
+24 B c3c2
+25 W a4a5
+26 B c2c1
+RESULT BLACK reason=resignation plies=26
+
+# GAME 2 WHITE=CLIENT2 BLACK=CLIENT1
+1 W c2c4
+2 B g7g5
+3 W g2g4
+4 B a7a5
+5 W a2a4
+6 B b7b6
+7 W d2d4
+8 B c7c5
+9 W d4d5
+10 B e7e6
+11 W d5d6
+12 B f7f5
+13 W h2h3
+14 B f5f4
+15 W e2e4
+16 B f4e3
+17 W f2e3
+18 B e6e5
+19 W e3e4
+20 B b6b5
+21 W c4b5
+22 B c5c4
+23 W b5b6
+24 B c4c3
+25 W b6b7
+26 B c3b2
+27 W b7b8
+RESULT WHITE reason=resignation plies=27
+
+# GAME 3 WHITE=CLIENT1 BLACK=CLIENT2
+1 W h2h3
+2 B g7g5
+3 W a2a4
+4 B c7c5
+5 W b2b3
+6 B d7d5
+7 W c2c4
+8 B d5d4
+9 W d2d3
+10 B b7b6
+11 W e2e4
+12 B g5g4
+13 W h3g4
+14 B f7f6
+15 W f2f4
+16 B e7e6
+17 W e4e5
+18 B a7a5
+19 W g4g5
+20 B h7h5
+21 W g5h6
+22 B f6f5
+23 W g2g3
+24 B b6b5
+25 W a4b5
+26 B a5a4
+27 W b3a4
+28 B h6h7
+29 W a4a5
+30 B h7h8
+31 W g3g4
+32 B f5g4
+33 W f4f5
+34 B g4g3
+35 W a5a6
+36 B g3g2
+37 W b5b6
+38 B g2g1
+RESULT BLACK reason=resignation plies=38
+
+# GAME 4 WHITE=CLIENT2 BLACK=CLIENT1
+1 W c2c4
+2 B b7b5
+3 W c4b5
+4 B c7c6
+5 W b5c6
+6 B d7c6
+7 W g2g4
+8 B c6c5
+9 W f2f4
+10 B c5c4
+11 W g4g5
+12 B a7a5
+13 W a2a4
+14 B e7e6
+15 W h2h4
+16 B f7f6
+17 W h4h5
+18 B e6e5
+19 W e2e4
+20 B c4c3
+21 W b2c3
+22 B e5f4
+23 W h5h6
+24 B g7h6
+25 W g5f6
+26 B f4f3
+27 W f6f7
+28 B f3f2
+29 W f7f8
+RESULT WHITE reason=resignation plies=29
+
+# GAME 5 WHITE=CLIENT1 BLACK=CLIENT2
+1 W a2a4
+2 B a7a6
+3 W b2b4
+4 B b7b5
+5 W a4b5
+6 B a6b5
+7 W c2c3
+8 B g7g5
+9 W d2d4
+10 B f7f5
+11 W g2g3
+12 B g5g4
+13 W d4d5
+14 B e7e6
+15 W d5e6
+16 B d7e6
+17 W f2f3
+18 B e6e5
+19 W f3g4
+20 B f5g4
+21 W e2e3
+22 B h7h5
+23 W h2h4
+24 B e5e4
+25 W c3c4
+26 B b5c4
+27 W b4b5
+28 B c4c3
+29 W b5b6
+30 B c3c2
+31 W b6c7
+32 B c2c1
+RESULT BLACK reason=resignation plies=32
+
+# GAME 6 WHITE=CLIENT2 BLACK=CLIENT1
+1 W c2c4
+2 B e7e5
+3 W e2e4
+4 B a7a5
+5 W g2g4
+6 B a5a4
+7 W c4c5
+8 B b7b5
+9 W a2a3
+10 B g7g5
+11 W d2d3
+12 B c7c6
+13 W h2h3
+14 B f7f6
+15 W f2f3
+16 B h7h6
+17 W b2b4
+18 B a4b3
+19 W f3f4
+20 B b3b2
+21 W f4f5
+22 B b2b1
+23 W a3a4
+RESULT WHITE reason=resignation plies=23
+
+# GAME 7 WHITE=CLIENT1 BLACK=CLIENT2
+1 W f2f3
+2 B c7c5
+3 W a2a4
+4 B g7g5
+5 W b2b3
+6 B h7h5
+7 W c2c4
+8 B f7f5
+9 W e2e3
+10 B g5g4
+11 W d2d3
+12 B h5h4
+13 W f3g4
+14 B f5g4
+15 W d3d4
+16 B h4h3
+17 W g2h3
+18 B c5d4
+19 W e3d4
+20 B g4h3
+21 W b3b4
+22 B e7e5
+23 W d4e5
+24 B d7d5
+25 W e5d6
+26 B b7b5
+27 W a4b5
+28 B a7a6
+29 W c4c5
+30 B a6a5
+31 W b4a5
+32 B c5c6
+33 W b5c6
+RESULT WHITE reason=resignation plies=33
+
