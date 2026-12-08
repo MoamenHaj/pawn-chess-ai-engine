@@ -1,5 +1,4 @@
 Made By Moamen Haj Yousef
-I.D:212489942
 Course: Intro to AI
 this readme is just an information how to run the project . all of the documentation are inside the pdf file and the logs i sent with the project .   
 To Make tournament using the server.2p.exe and anyaichess.exe file vs bot.exe ( my bot)  work: 
